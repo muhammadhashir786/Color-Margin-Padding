@@ -1,0 +1,104 @@
+/* Secion 1 */
+
+.box {
+  background-color: rgb(255, 221, 0);
+
+  height: 300px;
+  max-width: 500px;
+  width: 400px;
+  max-width: 500px;
+
+  /* Borders */
+
+  /* long way to write below code */
+
+  border-width: 4px;
+  border-style: solid;
+  border-color: red;
+
+  /* short way to write above code */
+
+  border: 4px solid red;
+
+  /* also change the order */
+
+  border: red 4px solid;
+
+  /* border styles */
+
+  border: 4px double red;
+  border: 4px dotted red;
+  border: 4px dashed red; /* if same properties written, last property will display  */
+  border: 4px groove red;
+  border: 4px ridge red;
+
+  /* Margin */
+
+  /* outside space is called margin */
+
+  margin: 20px;
+  margin: 200px;    /* last property will display */
+
+  /* Padding */
+
+  /* inside space is called padding */
+
+  padding: 15px;
+  padding: 40px;
+   
+  }
+
+  /* alag se is trah likh sakte hn */
+
+/* .box {
+    margin: 20px;
+    margin: 200px; 
+} */
+
+/* Short form of Secion 1 */
+
+/* 
+
+.box {
+  background-color: rgb(255, 221, 0);
+
+  height: 300px;
+  max-width: 500px;
+  width: 400px;
+  max-width: 500px;
+
+  border: 4px ridge red;
+
+  margin: 20px; 
+  padding: 15px;
+
+}     */
+
+/* Secion 2 */
+
+.box {
+  background-color: rgb(255, 221, 0);
+
+  height: 300px;
+  max-width: 500px;
+  width: 400px;
+  max-width: 500px;
+
+  border: 4px ridge red;
+
+  margin: 20px; 
+  margin-left: 400px;
+  
+  padding: 15px;
+
+}
+
+body {
+    margin: 0;
+}
+
+.box p {
+    color: white;
+    font-size: 25px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
